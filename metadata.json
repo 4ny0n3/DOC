@@ -1,0 +1,7 @@
+{
+  "name": "DOC Oficina - Sistema Integrado Pro",
+  "description": "Uma plataforma moderna de gestão para oficinas automotivas, incluindo controle de ordens de serviço, estoque de peças, serviços, agenda e fluxo de caixa com auxílio de IA para diagnósticos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
